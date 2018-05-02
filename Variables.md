@@ -7,3 +7,5 @@
 **ID** = unique VALUE that identifies the entry EX. _josephe, WH6102_
 
 **DOMAINKEY** = The Domain object property that holds the ID. EX. _andrewid, roomid_
+
+**TREEPATH** = The DN without the RDN.  EX. _ou=people,dc=mcs,dc=cmu,dc=edu_
